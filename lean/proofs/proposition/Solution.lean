@@ -1,7 +1,7 @@
 import Target
 import Mathlib.Tactic.NormNum.Prime
 
-theorem wishpool_target_proof : wishpool_target_prop := by
+theorem wishpool_solution : wishpool_target_prop := by
   intro p h
   simp only [List.mem_cons, List.not_mem_nil, or_false] at h
   rcases h with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
